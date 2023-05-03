@@ -1,0 +1,8 @@
+# What is AAA Budgeting
+AAA budgeting wants to be a budget tracking app focused on *simplicity* and *ease of use*, which prioritises speed over UX richness. The current solutions offer a complicated over engineered user experience that make the tracking of money a painful and overly cumbersome operation. The aim of AAA budgeting is to offer an easy and entry level user experience focused on simplicity targeted to users which have no budget tracking experience, without still not compromising on advanced features.
+
+## Budget tracking is the first step for financial independence
+Keeping track on how every person uses their money is the first step in order to understand where your money goes and which are your primary sources of income and debt; being aware on how you use your money makes you a more conscious individual and helps you understand where you can save money and improve your spending. Being able to save money without compromising on your lifestyle is the first step in your financial independence journey.
+
+## Simplicity is a choice
+Budget tracking isn't an *easy* procedure, but budget tracking systems do not seem to aid the people simplifying it. A mobile application should be first of all **easy to use** and **fast** without excessive barriers between the users and the features. The aim of AAA Budgeting is to provide the smoothest budget tracking experience possible. Making budget tracking easy means more people start to be conscious about their financial situation and independence.
